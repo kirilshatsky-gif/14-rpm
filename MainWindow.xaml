@@ -1,0 +1,31 @@
+﻿<Window x:Class="_14.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:_14"
+        mc:Ignorable="d"
+        Title="Выполнил студент группы ИС24 Шатский К.Д. 14 21." Height="146" Width="484">
+    <Window.Resources>
+        <Style TargetType="Button">
+            <Setter Property="Background" Value="LightGray"/>
+            <Setter Property="Foreground" Value="Black" />
+            <Setter Property="FontFamily" Value="Times New Roman" />
+            <Setter Property="Padding" Value="5" />
+            <Setter Property="Margin" Value="5"/>
+        </Style>
+    </Window.Resources>
+    <StackPanel Margin="10">
+        <Label Content="Кнопки для переключения между окнами:"/>
+
+        <StackPanel Orientation="Horizontal" VerticalAlignment="Top" Margin="5">
+            <Button Click="OpenPrimer1_Click" Content="Пример 1" />
+            <Button Click="OpenPrimer2_Click" Content="Пример 2" />
+            <Button Click="OpenPrimer3_Click" Content="Пример 3" />
+            <Button Click="OpenPrimer4_Click"  Content="Пример 4" />
+            <Button Click="OpenPrimer5_Click" Content="Пример 5" />
+            <Button Click="OpenOperation_Click" Content="Операции" />
+
+        </StackPanel>
+    </StackPanel>
+</Window>

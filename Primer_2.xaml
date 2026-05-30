@@ -1,0 +1,31 @@
+﻿<Window x:Class="_14.Primer_2"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:_14"
+        mc:Ignorable="d"
+        Title="Primer_2" Height="142" Width="403">
+    <Window.Resources>
+        <Style TargetType="Button">
+            <Style.Setters>
+                <Setter Property="Background" Value="DarkBlue"/>
+                <Setter Property="Foreground" Value="White"/>
+                <Setter Property="FontFamily" Value="Verdana"/>
+                <Setter Property="Padding" Value="5"/>
+                <Setter Property="Margin" Value="5"/>
+            </Style.Setters>
+        </Style>
+    </Window.Resources>
+    <StackPanel Margin="10">
+        <Label Content="Пример с обычным стилем"/>
+        
+        <StackPanel Orientation="Horizontal" VerticalAlignment="Top" Margin="5">
+        <Button Content="Открыть" />
+        <Button Content="Обработать" />
+        <Button Content="Сохранить" />
+        <Button Content="Закрыть" 
+            Padding="5"/>
+    </StackPanel>
+    </StackPanel>
+</Window>
